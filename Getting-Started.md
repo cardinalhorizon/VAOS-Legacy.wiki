@@ -2,7 +2,7 @@ This guide will explain how to set up VAOS on your hosting environment.
 
 # Prerequisites
 
-* PHP version 5.6.4
+* PHP version 5.6.4 or newer
 * OpenSSL PHP Extension
 * PDO PHP Extension
 * Mbstring PHP Extension
