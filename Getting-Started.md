@@ -40,6 +40,6 @@ Generate a unique application key used for encrypted data like sessions.
 
 `$ php artisan key:generate`
 
-Ensure the document root of your web server is the `vaos/public` folder. This could be accomplished using a symbolic link.
+Ensure the document root of your web server is the `VAOS/public` folder. This could be accomplished using a symbolic link.
 
 Go to `/setup` which will present you with a setup page where you will be prompted to enter the user information for your first user account. This account will automatically be made an administrator and you will be redirected to the Admin Panel once you have completed setup. This will also create all tables in the database necessary for VAOS.
