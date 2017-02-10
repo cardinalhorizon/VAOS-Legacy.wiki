@@ -1,3 +1,6 @@
+# DO NOT USE THIS GOD DAMN GUIDE!
+GO HERE: https://github.com/FSVAOS/VAOS/blob/master/Documentation/InstallationGuide.pdf
+
 This guide will explain how to set up VAOS on your hosting environment.
 
 # Prerequisites
@@ -43,3 +46,4 @@ Generate a unique application key used for encrypted data like sessions.
 Ensure the document root of your web server is the `VAOS/public` folder. This could be accomplished using a symbolic link.
 
 Go to `/setup` which will present you with a setup page where you will be prompted to enter the user information for your first user account. This account will automatically be made an administrator and you will be redirected to the Admin Panel once you have completed setup. This will also create all tables in the database necessary for VAOS.
+***
