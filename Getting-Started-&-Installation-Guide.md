@@ -4,6 +4,10 @@ Welcome to VAOS. My name is Taylor Broad, the creator of the system. VAOS was bo
 
 VAOS at it's core is more or less a Laravel project with a bunch of the VA stuff done for you. If you're a webmaster that knows a decent amount of writing php and or you have used and modified Laravel in the past, you should feel right at home. There's no module or skin addons or complex financial system getting in the way of creating the virtual community you want to build.
 
+If you are rather new at modifying php or becoming a webmaster, these guides should be able to get you well on your way with tutorials on how to modify everything for VAOS specifically.
+
+Please note that I am not going to rip directly into the Laravel documentation as that would be repeating what already has been done. So for the interest of time, occasionally you will find links to relevant sections of docs and even video tutorials to help you along the way.
+
 # Installation
 
 Due to the variations of environments, we need to break out the installation guide into 3 different sections: **Dedicated Hosting (VPS)**, **Shared Hosting /w SSH and Composer** and **Shared Hosting without SSH and Composer**.
@@ -26,5 +30,29 @@ Instead of making this guide way longer, Here is a guide to setup a secure hosti
 
 https://goo.gl/urUJFt
 
-What's not listed is how to update to php 7.1. That you can find rather easily by using our friend Google.
+What's not listed is how to update to PHP 7.1. That you can find rather easily by using our friend Google.
 
+The full list of requirements are as follows
+
+- MySQL 5.7
+- nginx 1.12.1 or Apache 2.4
+- PHP 7.0 and up (FPM version for nginx)
+- Git for updates
+- Composer (either via the .phar file or globally)
+
+### Pulling in the VAOS Project From GitHub
+
+With all our pre-requisites in place, it is now time to download the project. First we should decide on a installation directory. `/var/www` is created when you first install nginx. You can either create a sub directory to host the site in there, or put it in your linux home folder `/home/[yournamehere]`. Both methods are perfectly valid as long as the permissions are setup properly.
+
+Now, that we have decided, let's pull in the project. First, lets go over the syntax we will be using.
+
+`git clone [repository address] [folder name]`
+
+So, let's see it in action:
+
+```
+cd /var/www
+git clone https://github.com/fsvaos/vaos VAOS
+```
+
+This pulled the project and the latest updates from GitHub into the `/var/www/VAOS` folder.
