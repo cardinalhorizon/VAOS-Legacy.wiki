@@ -1,0 +1,17 @@
+# Introduction
+
+Welcome to VAOS. My name is Taylor Broad, the creator of the system. VAOS was born out of the lack of updates and innovation in the space of virtual airlines. Built on Laravel, myself and our contributors strive to bring the virtual airline space to the modern web era.
+
+VAOS at it's core is more or less a Laravel project with a bunch of the VA stuff done for you. If you're a webmaster that knows a decent amount of writing php and or you have used and modified Laravel in the past, you should feel right at home. There's no module or skin addons or complex financial system getting in the way of creating the virtual community you want to build.
+
+# Installation
+
+Due to the variations of environments, we need to break out the installation guide into 3 different sections: **Dedicated Hosting (VPS)**, **Shared Hosting /w SSH and Composer** and **Shared Hosting without SSH and Composer**.
+
+To understand what section you fall in, Here's a list of scenarios and examples.
+
+**Dedicated Hosting** - You have direct control over the entire operating system installed on either a virtual machine or a physical machine.
+
+**Shared Hosting Overall Definition** - This means you don't have direct control over the operating system and software installed and instead are presented with a control panel (cPanel, Webmin, etc) to manage your website. Your hosting account is usually stored in the `/home/[account]` folder and you have your `public_html` folder for where your website goes.
+
+**Shared Hosting /w SSH and Composer** - The above except your hosting company allows for you to make changes and run commands in a **S**ecure **SH**ell method (using PuTTY or macOS Terminal). Composer, a php dependency tool, is also installed on the server to manage php libraries which Laravel uses.
