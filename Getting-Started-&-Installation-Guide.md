@@ -15,3 +15,16 @@ To understand what section you fall in, Here's a list of scenarios and examples.
 **Shared Hosting Overall Definition** - This means you don't have direct control over the operating system and software installed and instead are presented with a control panel (cPanel, Webmin, etc) to manage your website. Your hosting account is usually stored in the `/home/[account]` folder and you have your `public_html` folder for where your website goes.
 
 **Shared Hosting /w SSH and Composer** - The above except your hosting company allows for you to make changes and run commands in a **S**ecure **SH**ell method (using PuTTY or macOS Terminal). Composer, a php dependency tool, is also installed on the server to manage php libraries which Laravel uses.
+
+## Dedicated Server
+
+Due to the many variations of operating systems you will find floating around in the linux space for dedicated hosting, we will be primarily focussing on Ubuntu 16.04 LTS. This operating system is the one that is being used to power the VAOS master system and FS Hub.
+
+### Pre-requisites
+
+Instead of making this guide way longer, Here is a guide to setup a secure hosting environment using **nginx, MySQL 5.7, and PHP 7.0**; also known as the **LEMP** stack.
+
+https://goo.gl/urUJFt
+
+What's not listed is how to update to php 7.1. That you can find rather easily by using our friend Google.
+
