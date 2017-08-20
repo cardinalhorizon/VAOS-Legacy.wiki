@@ -1,5 +1,3 @@
-# Installation
-
 Due to the variations of environments, we need to break out the installation guide into 3 different sections: **Dedicated Hosting (VPS)**, **Shared Hosting /w SSH and Composer** and **Shared Hosting without SSH and Composer**.
 
 To understand what section you fall in, Here's a list of scenarios and examples.
