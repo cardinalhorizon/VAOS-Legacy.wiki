@@ -44,3 +44,29 @@ git clone https://github.com/fsvaos/vaos VAOS
 ```
 
 This pulled the project and the latest updates from GitHub into the `/var/www/VAOS` folder.
+
+### Running Composer to Install Dependencies
+
+Next we need to pull all of our dependencies into the project folder. Without this step, you will have 500 error's everywhere. To do this, there are 2 methods, if you installed Composer globally on your server (the recommended method), you can simply run this command:
+
+`composer install`
+
+However, if you do not have composer installed globally, there's a second method. On the composer website, download the manual composer.phar file located in the large list of versions near the bottom of the download page. Upload it to your server in the same directory as the project folder and simply do:
+
+`php composer.phar install`
+
+This method is also good if you are having issues with the php CLI spitting out errors regarding versions from dependencies.
+
+### .env File Copy
+
+This next step is rather simple. Now we need to make a copy of the example .env file to make it an active file. To do so, just run this command:
+
+`cp .env.example .env`
+
+**What .env File???**
+
+Since the .env file starts with a `.`, the operating system treats this file as a hidden one and therefore cannot be seen by running a simple `ls` command.
+
+### Your Home Free
+
+Assuming you have your web server now pointed to the `/var/www/VAOS/public` directory, navigate to `http://yoursite.com/setup` to complete the rest of the installation.
