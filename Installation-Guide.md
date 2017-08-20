@@ -1,3 +1,5 @@
+![](https://cdn-images-1.medium.com/max/1600/1*j2eXtMt4J2oRKXHrG2L5GQ.jpeg)
+
 Due to the variations of environments, we need to break out the installation guide into 3 different sections: **Dedicated Hosting (VPS)**, **Shared Hosting /w SSH and Composer** and **Shared Hosting without SSH and Composer**.
 
 To understand what section you fall in, Here's a list of scenarios and examples.
@@ -71,3 +73,11 @@ Since the .env file starts with a `.`, the operating system treats this file as 
 ### Your Home Free
 
 Assuming you have your web server now pointed to the `/var/www/VAOS/public` directory, navigate to `http://yoursite.com/setup` to complete the rest of the installation.
+
+## Shared Hosting with SSH
+
+Shared hosting can be a convenience for operations of your website, however can be a headache on the setup. If you have secure shell access, the dedicated hosting steps are basically the same steps you can do. They can vary in a few ways however depending on how the company has their root website assigned on your account. Sometimes you cannot control where the root of the website is and therefore is locked to the `public_html` folder. In this case do the following.
+
+1. Follow the Dedicated Server Install Gude
+2. Copy the contents of the `VAOS/public` directory to the public_html folder
+3. 
