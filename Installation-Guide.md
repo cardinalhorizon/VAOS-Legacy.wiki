@@ -80,4 +80,76 @@ Shared hosting can be a convenience for operations of your website, however can 
 
 1. Follow the Dedicated Server Install Gude
 2. Copy the contents of the `VAOS/public` directory to the public_html folder
-3. 
+3. modify the `index.php` and `legacy_ACARS/boot.php` files to point back to their appropriate directories.
+
+### Modifying the index.php and legacy_ACRS/boot.php Files
+
+With code examples, let's dive into modifying these files so they point back to the appropriate directories. First we need to know how the linux directory structure works and how it finds it's files. To do so, let's breakdown this example from the `index.php` file:
+
+```php
+require __DIR__.'/../bootstrap/autoload.php';
+```
+
+First thing on the list (other than require) is `__DIR__`. This is a function which gives the location of the currently executing file. This is not as important as the next part.
+
+`../` means move back one directory. This is the equivalent of the back button in Explorer or Finder. So why is this important?
+
+Well the directory structure of a standard Laravel application is as follows:
+
+```
+| VAOS
+|-- app
+|-- bootstrap
+|-- config
+|-- database
+|-- public (entry point)
+|-- resources
+|-- routes
+|-- storage
+|-- tests
+```
+if our entry point is within the public folder, basically what `'/../bootstrap/autoload.php'` is doing is asking to go up to the project directory and then enter the `bootstrap` directory.
+
+** How do we apply this knowledge??**
+
+Simple. Since we moved the contents of the `VAOS/public` directory to `public_html`, we need to point it to the `VAOS` directory now since it won't find `bootstrap` one directory up. In other words:
+
+```php
+require __DIR__.'/../VAOS/bootstrap/autoload.php';
+```
+
+So now that I explained it, let's get into the code you need to modify and the use case.
+
+### On Root of public_html folder
+
+Modify Line `22` and `36` in `index.php`:
+
+```php
+require __DIR__.'/../VAOS/bootstrap/autoload.php';
+
+$app = require_once __DIR__.'/../VAOS/bootstrap/app.php';
+```
+
+Modify Line `13` in `legacy_ACARS/boot.php`:
+
+```php
+$dotenv = new \Dotenv\Dotenv(__DIR__."/../../VAOS");
+```
+
+### Sub Domain in public_html folder
+
+If you are placing a sub domain folder (`public_html/vaos`) Do this:
+
+Modify Line `22` and `36` in `index.php`:
+
+```php
+require __DIR__.'/../../VAOS/bootstrap/autoload.php';
+
+$app = require_once __DIR__.'/../../VAOS/bootstrap/app.php';
+```
+
+Modify Line `13` in `legacy_ACARS/boot.php`:
+
+```php
+$dotenv = new \Dotenv\Dotenv(__DIR__."/../../../VAOS");
+```
