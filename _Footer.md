@@ -1,2 +1,2 @@
 Virtual Airline Operations System Project.
-Copyright 2017 Cardinal Horizon Inc.
+Copyright 2018 Cardinal Horizon Inc.
