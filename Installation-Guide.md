@@ -82,6 +82,8 @@ Shared hosting can be a convenience for operations of your website, however can 
 2. Copy the contents of the `VAOS/public` directory to the public_html folder
 3. modify the `index.php` and `legacy_ACARS/boot.php` files to point back to their appropriate directories.
 
+**IF YOU DON"T HAVE A VENDOR FOLDER, YOU HAVE THE WRONG DOWNLAOD. LOOK FOR THE .TAR FILES**
+
 ### Modifying the index.php and legacy_ACRS/boot.php Files
 
 With code examples, let's dive into modifying these files so they point back to the appropriate directories. First we need to know how the linux directory structure works and how it finds it's files. To do so, let's breakdown this example from the `index.php` file:
