@@ -13,7 +13,7 @@ To understand what section you fall in, Here's a list of scenarios and examples.
 ****__PLEASE NOTE THAT EVERY SHARED HOSTING ENVIRONMENT IS COMPLETELY DIFFERENT FROM ANOTHER. PLEASE CONSULT YOUR HOSTING COMPANY FOR QUESTIONS IN REGARDS TO SUPPORTING LARAVEL. IF THEY CANNOT SUPPORT LARAVEL, FIND A NEW HOST.__****
 ## Dedicated Server
 
-Due to the many variations of operating systems you will find floating around in the linux space for dedicated hosting, we will be primarily focussing on Ubuntu 16.04 LTS. This operating system is the one that is being used to power the VAOS master system and FS Hub.
+Due to the many variations of operating systems you will find floating around in the linux space for dedicated hosting, we will be primarily focussing on Ubuntu 18.04 LTS. This operating system is the one that is being used to power the VAOS master server.
 
 ### Pre-requisites
 
