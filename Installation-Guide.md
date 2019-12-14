@@ -132,7 +132,7 @@ require __DIR__.'/../VAOS/bootstrap/autoload.php';
 
 $app = require_once __DIR__.'/../VAOS/bootstrap/app.php';
 ```
-
+Note: The following steps are for Pre-2.0 installations and do not apply anymore.
 Modify Line `13` in `legacy_ACARS/boot.php`:
 
 ```php
