@@ -78,7 +78,7 @@ Assuming you have your web server now pointed to the `/var/www/VAOS/public` dire
 
 Shared hosting can be a convenience for operations of your website, however can be a headache on the setup. If you have secure shell access, the dedicated hosting steps are basically the same steps you can do. They can vary in a few ways however depending on how the company has their root website assigned on your account. Sometimes you cannot control where the root of the website is and therefore is locked to the `public_html` folder. In this case do the following.
 
-1. Install the binary files located on the Releases Page (https://github.com/FSVAOS/VAOS/releases)
+1. Install the binary files located here. https://us.assets.fsvaos.net/vaos-2.0_sh.zip
 2. Copy the contents of the `VAOS/public` directory to the public_html folder
 3. modify the `index.php` and `legacy_ACARS/boot.php` files to point back to their appropriate directories.
 
