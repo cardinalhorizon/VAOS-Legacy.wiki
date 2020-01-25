@@ -88,7 +88,7 @@ If you decide to instead download directly from GitHub, use the following steps 
 
 **IF YOU DON"T HAVE A VENDOR FOLDER, YOU HAVE THE WRONG DOWNLAOD. LOOK FOR THE .TAR FILES**
 
-### Modifying the index.php and legacy_ACRS/boot.php Files
+### How to modify the index.php file to direct to the VAOS folder.
 
 With code examples, let's dive into modifying these files so they point back to the appropriate directories. First we need to know how the linux directory structure works and how it finds it's files. To do so, let's breakdown this example from the `index.php` file:
 
@@ -119,7 +119,7 @@ if our entry point is within the public folder, basically what `'/../bootstrap/a
 
 ** How do we apply this knowledge??**
 
-Simple. Since we moved the contents of the `VAOS/public` directory to `public_html`, we need to point it to the `VAOS` directory now since it won't find `bootstrap` one directory up. In other words:
+Simple. Since the contents of `VAOS/public` are in the `public_html`, we need to point it to the `VAOS` directory now since it won't find `bootstrap` one directory up. In other words:
 
 ```php
 require __DIR__.'/../VAOS/bootstrap/autoload.php';
@@ -136,7 +136,7 @@ require __DIR__.'/../VAOS/bootstrap/autoload.php';
 
 $app = require_once __DIR__.'/../VAOS/bootstrap/app.php';
 ```
-Note: The following steps are for Pre-2.0 installations and do not apply anymore.
+**Note: The following steps are for Pre-2.0 installations and do not apply anymore.**
 Modify Line `13` in `legacy_ACARS/boot.php`:
 
 ```php
